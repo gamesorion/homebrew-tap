@@ -1,8 +1,8 @@
 class Gamesorion < Formula
   desc "Upload browser games to Games Orion and prepare their releases"
   homepage "https://console.gamesorion.com/sdk/command-line"
-  url "https://console.gamesorion.com/sdk/agent/orion-1.3.0.mjs"
-  sha256 "14fbf4b6dbff339b42355fd715b2cbcdeed809a644e5499f2a98e4290ee87d7c"
+  url "https://console.gamesorion.com/sdk/agent/orion-1.4.0.mjs"
+  sha256 "8890453f33a16d575318b1d2e67104384fea6ce3d0f3efce23cdaae123c15f5a"
 
   depends_on "node"
 
